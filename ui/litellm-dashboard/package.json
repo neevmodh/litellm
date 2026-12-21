@@ -47,7 +47,7 @@
     "openai": "4.104.0",
     "openapi-fetch": "^0.17.0",
     "openapi-react-query": "^0.5.4",
-    "papaparse": "5.5.3",
+    "papaparse": "5.7.1",
     "react": "19.2.8",
     "react-copy-to-clipboard": "5.1.1",
     "react-dom": "19.2.8",
